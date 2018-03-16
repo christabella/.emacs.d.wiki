@@ -72,7 +72,9 @@ What do all those "jsx-a11y" warnings mean when you run eslint?
 
 ARIA (Accessibile Rich Internet Applications): Standardized, easy as pie, and has no JavaScript coding overhead :100::pray: It is used to map the DOM tree to the AOM (Accessibility Object Model) tree:
 
-![img](jsa11y/DOM-a11y-tree_2018-03-13_14-38-32.png) For more details, here's a [super freakin' awesome explanation of the AOM](http://wicg.github.io/aom/explainer.html).
+![overview of how everything ties together](http://wicg.github.io/aom/images/DOM-a11y-tree.png)
+
+For more details, here's a [super freakin' awesome explanation of the AOM](http://wicg.github.io/aom/explainer.html).
 
 
 <a id="org4f7adf1"></a>
@@ -174,7 +176,9 @@ Web Content Accessibility Guidelines (WCAG) 2.0 defines how to make Web content 
 
 Native elements are implicitly mapped to accessibility API's. For example, an `<img>` element will automatically be mapped to an accessibility node with a role of `"image"` and a label based on the `alt` attribute (if present).
 
-![img](🍑 Low-hanging fruits/a11y-node-img_2018-03-14_11-31-54.png) What happens with the screen reader if no `alt` attribute is specified?
+![how img maps to accessibility API](http://wicg.github.io/aom/images/a11y-node-img.png)
+
+What happens with the screen reader if no `alt` attribute is specified?
 
 
 <a id="orgda948e8"></a>
