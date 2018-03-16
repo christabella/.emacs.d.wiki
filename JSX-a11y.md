@@ -7,7 +7,7 @@
   - ["Anchor used as a button"](#org4f7adf1)
   - ["Need keyboard listeners" + "Require a role"](#orgdd91e71)
     - [Option 1: Add role and onKeyPress](#orgb4685fd)
-    - [Option 2: Make into a <button>](#orge6ab89c)
+    - [Option 2: Make into a `<button>`](#orge6ab89c)
 - [🍑 Low-hanging fruits](#org8693eac)
   - [GUIDELINE 1.1: PROVIDE TEXT ALTERNATIVES](#org6e7013f)
     - [`<img alt="">`](#orgb407d40)
@@ -145,7 +145,7 @@ e.g. `ProductCard.js`
 
 <a id="orge6ab89c"></a>
 
-### Option 2: Make into a <button>
+### Option 2: Make into a `<button>`
 
 Vanilla buttons have keypress handlers baked in already!
 
