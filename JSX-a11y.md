@@ -74,7 +74,7 @@ ARIA (Accessibile Rich Internet Applications): Standardized, easy as pie, and ha
 
 ![overview of how everything ties together](http://wicg.github.io/aom/images/DOM-a11y-tree.png)
 
-For more details, here's a [super freakin' awesome explanation of the AOM](http://wicg.github.io/aom/explainer.html).
+For more details, here's a [super awesome explanation of the AOM](http://wicg.github.io/aom/explainer.html).
 
 
 <a id="org4f7adf1"></a>
