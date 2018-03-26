@@ -155,7 +155,7 @@ Vanilla buttons have keypress handlers baked in already!
 </button>
 ```
 
-(But this fucked the CSS up a bit.)
+(But this screwed the CSS up a bit so you'll have to fix that.)
 
 
 <a id="org8693eac"></a>
