@@ -134,6 +134,8 @@ e.g. `ProductCard.js`
 </div>
 ```
 
+`onClick` function needs to be modified to check for the key event -- generally for buttons to submit the button upon spacebar or return key.
+
 1.  Also needs to be made focusable with `tabIndex="0"` (the [no-noninteractive-tabindex Markdown doc](https://github.com/evcohen/eslint-plugin-jsx-a11y/blob/master/docs/rules/no-noninteractive-tabindex.md) for more details).
 
     Otherwise this new error pops up:
